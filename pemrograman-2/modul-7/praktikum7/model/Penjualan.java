@@ -70,7 +70,6 @@ public class Penjualan {
         this.buku = buku;
     }
 
-    // Foreign key diambil dari objek relasinya
     public int getPelangganId() {
         return pelanggan.getPelangganId();
     }
