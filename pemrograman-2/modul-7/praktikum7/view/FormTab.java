@@ -14,7 +14,6 @@ import java.sql.SQLException;
 import java.util.List;
 import java.util.function.Function;
 
-/** Kerangka bersama: form di atas, tombol CRUD, lalu tabel. */
 public abstract class FormTab<T> extends Tab {
     protected final TableView<T> tabel = new TableView<>();
     private final GridPane form = new GridPane();
