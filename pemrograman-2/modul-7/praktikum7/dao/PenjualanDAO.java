@@ -32,7 +32,7 @@ public class PenjualanDAO {
 
     public void insert(Penjualan j) throws SQLException {
         try (Connection c = Koneksi.getConnection()) {
-            c.setAutoCommit(false); // jika ada yang gagal, semua perubahan dibatalkan
+            c.setAutoCommit(false);
             try {
                 kurangiStok(c, j.getBukuId(), j.getJumlah());
                 String sql = "INSERT INTO penjualan (jumlah, total_harga, tanggal, pelanggan_id, buku_id) "
